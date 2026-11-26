@@ -1,0 +1,15 @@
+# Secrets and local credentials — never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
